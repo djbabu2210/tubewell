@@ -1,0 +1,214 @@
+# ===================================
+# JAVA & SPRING BOOT
+# ===================================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+*.iml
+.idea/
+*.db
+*.h2.db
+
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+!gradle/
+
+# Spring Boot specific
+application-*.properties
+application-*.yml
+!application.properties
+!application.yml
+!application-h2.properties
+
+# ===================================
+# ANGULAR & NODE.JS
+# ===================================
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+.angular/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Angular specific
+/frontend/tubewell-app/dist/
+/frontend/tubewell-app/.angular/
+/frontend/tubewell-app/node_modules/
+
+# ===================================
+# DATABASE & ENVIRONMENT
+# ===================================
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+data/
+database/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+.envrc
+
+# ===================================
+# DEPLOYMENT & CLOUD
+# ===================================
+# Docker
+.dockerignore
+docker-compose.override.yml
+docker-compose.local.yml
+
+# Railway
+.railway/
+
+# Vercel
+.vercel/
+.now/
+
+# Heroku
+/Procfile
+/app.json
+
+# AWS
+.aws/
+.elasticbeanstalk/
+
+# Google Cloud
+.gcloud/
+gcp-key.json
+
+# ===================================
+# IDEs & EDITORS
+# ===================================
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.ipr
+*.iml
+out/
+
+# Eclipse
+.metadata/
+.recommenders/
+.project
+.classpath
+.settings/
+bin/
+
+# NetBeans
+nbproject/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# ===================================
+# OPERATING SYSTEM
+# ===================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.Trash-*
+.nfs*
+
+# ===================================
+# LOGS & TEMPORARY FILES
+# ===================================
+logs/
+*.log
+*.log.*
+log/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*~
+
+# ===================================
+# SECURITY & SECRETS
+# ===================================
+# SSL/TLS certificates
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+
+# API keys and secrets
+secrets/
+.secrets/
+config/secrets/
+*secret*
+*key*
+*password*
+*token*
+
+# ===================================
+# MISCELLANEOUS
+# ===================================
+# Coverage reports
+coverage/
+*.lcov
+.nyc_output/
+
+# Test results
+test-results/
+junit.xml
+coverage.xml
+
+# Cache directories
+.cache/
+.parcel-cache/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache

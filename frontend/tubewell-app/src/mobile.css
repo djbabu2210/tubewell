@@ -1,0 +1,325 @@
+/* Mobile-specific enhancements for TubeWell */
+
+/* Fix for iOS safe areas */
+@supports (padding: max(0px)) {
+
+    .mobile-header,
+    .mobile-main,
+    .mobile-footer {
+        padding-left: max(15px, env(safe-area-inset-left));
+        padding-right: max(15px, env(safe-area-inset-right));
+    }
+
+    .mobile-header {
+        padding-top: max(15px, env(safe-area-inset-top));
+    }
+
+    .mobile-footer {
+        padding-bottom: max(15px, env(safe-area-inset-bottom));
+    }
+}
+
+/* Prevent zoom on input focus (iOS) */
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="number"],
+input[type="password"],
+textarea,
+select {
+    font-size: 16px;
+    transform: translateZ(0);
+    -webkit-appearance: none;
+    appearance: none;
+    border-radius: 8px;
+}
+
+/* Better touch targets */
+.btn,
+button,
+.clickable {
+    min-height: 44px;
+    min-width: 44px;
+}
+
+/* Smooth scrolling for mobile */
+html {
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Remove tap highlight on mobile */
+* {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+/* Allow text selection in inputs and content */
+input,
+textarea,
+.selectable {
+    -webkit-user-select: auto;
+    user-select: auto;
+}
+
+/* Mobile modal improvements */
+@media (max-width: 768px) {
+    .mobile-modal {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 9999;
+        background: rgba(0, 0, 0, 0.5);
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 20px 10px;
+        overflow-y: auto;
+    }
+
+    .mobile-modal-content {
+        background: white;
+        border-radius: 12px;
+        width: 100%;
+        max-width: 400px;
+        max-height: 90vh;
+        overflow-y: auto;
+        margin-top: auto;
+        margin-bottom: auto;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .mobile-modal-header {
+        padding: 20px;
+        border-bottom: 1px solid #eee;
+        position: sticky;
+        top: 0;
+        background: white;
+        border-radius: 12px 12px 0 0;
+    }
+
+    .mobile-modal-body {
+        padding: 20px;
+    }
+
+    .mobile-modal-footer {
+        padding: 20px;
+        border-top: 1px solid #eee;
+        background: #f8f9fa;
+        border-radius: 0 0 12px 12px;
+    }
+}
+
+/* Improved form styling for mobile */
+@media (max-width: 768px) {
+    .mobile-form-group {
+        margin-bottom: 20px;
+    }
+
+    .mobile-input {
+        width: 100%;
+        padding: 16px;
+        border: 2px solid #ddd;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: border-color 0.3s;
+    }
+
+    .mobile-input:focus {
+        outline: none;
+        border-color: #007bff;
+        box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+    }
+
+    .mobile-file-input {
+        padding: 12px;
+        border: 2px dashed #ddd;
+        border-radius: 8px;
+        text-align: center;
+        cursor: pointer;
+    }
+
+    .mobile-hint {
+        display: block;
+        font-size: 14px;
+        color: #666;
+        margin-top: 5px;
+    }
+
+    .mobile-preview-group {
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .mobile-image-preview {
+        max-width: 150px;
+        max-height: 150px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+}
+
+/* Customer card improvements for mobile */
+@media (max-width: 768px) {
+    .mobile-card {
+        padding: 16px;
+        margin-bottom: 16px;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .mobile-card:active {
+        transform: scale(0.98);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .customer-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 16px;
+    }
+
+    .mobile-image {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        margin-right: 16px;
+        object-fit: cover;
+    }
+
+    .customer-info {
+        flex: 1;
+    }
+
+    .mobile-name {
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 4px;
+        color: #333;
+    }
+
+    .mobile-mobile {
+        font-size: 14px;
+        color: #666;
+    }
+
+    .mobile-stats {
+        display: flex;
+        justify-content: space-around;
+        margin: 16px 0;
+        padding: 12px;
+        background: #f8f9fa;
+        border-radius: 8px;
+    }
+
+    .mobile-stat {
+        text-align: center;
+    }
+
+    .mobile-balance {
+        text-align: center;
+        font-size: 16px;
+        font-weight: bold;
+        padding: 12px;
+        border-radius: 8px;
+        margin: 16px 0;
+    }
+
+    .mobile-actions {
+        display: flex;
+        gap: 8px;
+        margin-top: 16px;
+    }
+
+    .mobile-btn {
+        flex: 1;
+        padding: 12px 8px;
+        font-size: 14px;
+        border-radius: 6px;
+        text-align: center;
+    }
+}
+
+/* Loading states */
+.loading-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #666;
+}
+
+/* Pull-to-refresh indicator */
+@media (max-width: 768px) {
+    .pull-to-refresh {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .pull-indicator {
+        position: absolute;
+        top: -60px;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 15px;
+        background: rgba(0, 123, 255, 0.1);
+        border-radius: 30px;
+        transition: top 0.3s;
+    }
+
+    .pull-indicator.active {
+        top: 20px;
+    }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .btn {
+        border: 2px solid currentColor;
+    }
+
+    .card {
+        border: 1px solid #333;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #1a1a1a;
+        color: #ffffff;
+    }
+
+    .card {
+        background-color: #2d2d2d;
+        color: #ffffff;
+    }
+
+    .mobile-input {
+        background-color: #3a3a3a;
+        border-color: #555;
+        color: #ffffff;
+    }
+
+    .mobile-modal-content {
+        background-color: #2d2d2d;
+    }
+
+    .mobile-modal-header,
+    .mobile-modal-footer {
+        background-color: #3a3a3a;
+        border-color: #555;
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "name": "tubewell-management-system",
+    "version": "1.0.0",
+    "description": "Complete TubeWell Customer Management System with Angular frontend and Java Spring Boot backend",
+    "scripts": {
+        "start": "npm run start:frontend",
+        "start:frontend": "cd frontend/tubewell-app && npm start",
+        "start:backend": "cd backend && ./gradlew bootRun",
+        "build": "npm run build:frontend && npm run build:backend",
+        "build:frontend": "cd frontend/tubewell-app && npm run build",
+        "build:backend": "cd backend && ./gradlew build",
+        "install:frontend": "cd frontend/tubewell-app && npm install",
+        "install:backend": "echo 'Backend dependencies managed by Gradle'",
+        "dev": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+        "setup": "npm run install:frontend"
+    },
+    "keywords": [
+        "tubewell",
+        "customer-management",
+        "angular",
+        "spring-boot",
+        "java",
+        "mysql",
+        "hindi",
+        "billing"
+    ],
+    "author": "TubeWell Management Team",
+    "license": "MIT",
+    "devDependencies": {
+        "concurrently": "^8.2.0"
+    }
+}
