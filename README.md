@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TubeWell Customer Management System 📱💰
 
 **नलकूप ग्राहक प्रबंधन सिस्टम** - A comprehensive customer management application for tubewell operators to track customer usage, time, and payments.
